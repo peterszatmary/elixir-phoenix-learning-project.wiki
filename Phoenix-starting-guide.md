@@ -5,4 +5,4 @@ See commit number [4dd8a220df4b55667d1c378194814719941af8a9](https://github.com/
 
 And Viola !!
 
-[!tryme phoenix page](https://github.com/peterszatmary/just-like-that/blob/master/imgs/phoenix-elixir-learning-project/try-me-page.png)
+![tryme phoenix page](https://github.com/peterszatmary/just-like-that/blob/master/imgs/phoenix-elixir-learning-project/try-me-page.png)
